@@ -1,19 +1,26 @@
-# PHP Básico
+# Projeto PHP
 
-Projeto feito na ETEC por **Estevão Freitas**, formado pela ETEC em Informática e Informática para Internet.
+Projeto em PHP desenvolvido por **Estevão Freitas**, formado pela ETEC em Informática e Informática para Internet.
 
-## O que tem aqui
+## Tecnologias
 
-- `index.php` — variáveis, lista (array) e exibição segura com `htmlspecialchars`
+PHP e HTML.
 
-## Como recriar aprendendo
+## Estrutura
 
-1. Crie `index.php` e abra com `<?php`.
-2. Crie as variáveis `$nome` e `$curso`.
-3. Mostre os valores dentro do HTML.
-4. Crie a lista de tecnologias e percorra com `foreach`.
-5. Adicione uma tecnologia nova e recarregue a página.
+- `index.php` — variáveis, array de tecnologias e exibição segura de dados
 
-## Como rodar
+## Execução
 
-Com PHP instalado, na pasta do projeto: `php -S localhost:8000` e abra `http://localhost:8000` no navegador.
+```bash
+php -S localhost:8000
+```
+
+Acessar `http://localhost:8000` no navegador.
+
+## Funcionamento
+
+1. Variáveis armazenam nome e formação.
+2. Um array concentra as tecnologias exibidas.
+3. `foreach` percorre o array e gera a lista em HTML.
+4. `htmlspecialchars` protege a saída contra caracteres especiais.
